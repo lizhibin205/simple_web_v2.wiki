@@ -15,13 +15,7 @@ spring.jpa.show-sql=true
 
 日志配置
 
-spring-boot默认使用logback记录日志，并且已info级别输出到控制台
-```
-logging.level.root=INFO
-logging.path="E:\\apps\\logs\\bytrees"
-logging.file="bytrees.log"
-logging.file.max-history=10
-```
+* logback.xml
 
 usage
 ```
