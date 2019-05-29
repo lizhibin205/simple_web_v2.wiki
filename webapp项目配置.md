@@ -12,7 +12,8 @@ spring.datasource.password=${BYTREES_MYSQL_PASSWORD}
 
 ## 日志配置
 
-logback.xml
+logback.xml，可参考[logback配置](https://logback.qos.ch/manual/layouts.html)
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- 根节点 , logback的全局配置 , 包含3个属性
