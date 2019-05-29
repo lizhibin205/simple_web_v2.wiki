@@ -16,5 +16,8 @@ logback.xml
 
 usage
 ```
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
 private final static Logger logger = LoggerFactory.getLogger(HealthCheckController.class); 
 ```
